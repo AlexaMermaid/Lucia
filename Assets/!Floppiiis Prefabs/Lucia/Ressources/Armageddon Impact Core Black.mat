@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Armageddon Impact Core Black
+  m_Shader: {fileID: 4800000, guid: 130d7621edc601c468f941c56b522703, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _TEXTURE1COLOR_ON
+  - _TEXTURE2COLOR_ON
+  - _TEXTURE3COLOR_ON
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 4000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _DissolveGuide:
+        m_Texture: {fileID: 2800000, guid: d4eec26eb4f65b840a4630acda8d4aaa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Distortion1:
+        m_Texture: {fileID: 2800000, guid: 716621c7328c3dd4db93b4c01c1d4e07, type: 3}
+        m_Scale: {x: 0.3, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+    - _Distortion2:
+        m_Texture: {fileID: 2800000, guid: 8806362d7e9ad5141b23999ce01adc8c, type: 3}
+        m_Scale: {x: 3, y: 3}
+        m_Offset: {x: 0, y: 0}
+    - _Distortion3:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DistortionMain:
+        m_Texture: {fileID: 2800000, guid: 937f970535e429b4a9dea5cb847e8dbd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DistortionMask:
+        m_Texture: {fileID: 2800000, guid: d4eec26eb4f65b840a4630acda8d4aaa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: b9963b4de24d6724b8a4157c235cee89, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask:
+        m_Texture: {fileID: 2800000, guid: 9a5ca250dbfcdec4bab16493c999ea0b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskDistortion:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SecondaryTex:
+        m_Texture: {fileID: 2800000, guid: 9a5ca250dbfcdec4bab16493c999ea0b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture1:
+        m_Texture: {fileID: 2800000, guid: 8c2ba11c031f30747abe2e9d52d3483d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2:
+        m_Texture: {fileID: 2800000, guid: ff7c1a0945285554aba98634a86cb6ef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture3:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Additive: 0.0002
+    - _AlphaBlend: 30
+    - _Blendness: 5
+    - _Bloom: 1
+    - _BumpScale: 1
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DistMainStrength: 1
+    - _DistMaskStrength: 0.5
+    - _DistSecondStrength: 0.2
+    - _Distortion1Strength: 0.3
+    - _Distortion1X: 1
+    - _Distortion1Y: -1
+    - _Distortion2Strength: 0.1
+    - _Distortion2X: 0
+    - _Distortion2Y: 0
+    - _Distortion3Strength: 0
+    - _Distortion3X: 0
+    - _Distortion3Y: 0
+    - _DstBlend: 0
+    - _EmissionBloom: 15
+    - _EmissionScaleUI: 0
+    - _Emissionpower: 50
+    - _Glossiness: 0.5
+    - _Glow: 2
+    - _InvFade: 3
+    - _MaskDisortionX: 0
+    - _MaskDisortionY: 0
+    - _MaskDistortionStrength: 0
+    - _MaskRotation: 0
+    - _MaskX: 0
+    - _MaskY: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _SrcBlend: 1
+    - _Texture1Color: 1
+    - _Texture1Rotation: 0.1
+    - _Texture1Strength: 4
+    - _Texture1X: 2
+    - _Texture1Y: -2
+    - _Texture2Color: 1
+    - _Texture2Rotation: 1
+    - _Texture2Strength: 100
+    - _Texture2X: 0
+    - _Texture2Y: 0
+    - _Texture3Color: 1
+    - _Texture3Rotation: 0
+    - _Texture3Strength: 0
+    - _Texture3X: 0
+    - _Texture3Y: 0
+    - _UVSec: 0
+    - _ZWrite: 1
+    - __dirty: 1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DistMainSpeed: {r: 0.3, g: 0.1, b: 0, a: 0}
+    - _DistMaskSpeed: {r: -0.1, g: 0.11, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _EmissionColorUI: {r: 1, g: 1, b: 1, a: 1}
+    - _HighlightCol: {r: 2, g: 2, b: 2, a: 0}
+    - _MainTexSpeed: {r: 0.1, g: -0.1, b: 0, a: 0}
+    - _SecondCol: {r: 3.031433, g: 3.031433, b: 3.031433, a: 0}
+    - _SecondSpeed: {r: 0.01, g: -0.01, b: 0, a: 0}
+    - _StepHighlight: {r: 0.81, g: 1.24, b: 0, a: 0}
+    - _TintColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_BuildTextureStacks: []
